@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{510AAAB4-1ADC-8D80-4AB5-25D1DB540CC9}</ProjectGuid>
+    <ProjectGuid>{05FF56AF-1B07-7A6C-A2DE-8A0331DB67ED}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp-firstpass</AssemblyName>
@@ -1323,15 +1323,15 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="BrainCloud.csproj">
-      <Project>{15454C07-BB69-DF59-D978-97EB8E81E728}</Project>
+      <Project>{CF4B646B-9524-95D3-1F2E-362BA332911F}</Project>
       <Name>BrainCloud</Name>
     </ProjectReference>
     <ProjectReference Include="Photon.Realtime.csproj">
-      <Project>{A594F302-AA7A-2638-C445-2C492FF3A1E6}</Project>
+      <Project>{73555F21-A201-CD39-E7B9-D482643553AF}</Project>
       <Name>Photon.Realtime</Name>
     </ProjectReference>
     <ProjectReference Include="Photon.Chat.csproj">
-      <Project>{CC8A6790-971C-BB5C-4C0B-889EF7F131A2}</Project>
+      <Project>{290C937A-BB8A-79E9-3395-5D377BCC054A}</Project>
       <Name>Photon.Chat</Name>
     </ProjectReference>
   </ItemGroup>

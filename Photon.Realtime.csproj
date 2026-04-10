@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{A594F302-AA7A-2638-C445-2C492FF3A1E6}</ProjectGuid>
+    <ProjectGuid>{73555F21-A201-CD39-E7B9-D482643553AF}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Photon.Realtime</AssemblyName>

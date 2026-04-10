@@ -22,6 +22,7 @@ public class GameManager : MonoBehaviour
 
     public Transform spawnPoint1;
     public Transform spawnPoint2;
+    public Transform spawnPointBot;
 
     public int player1Score = 0;
     public int player2Score = 0;
@@ -44,15 +45,22 @@ public class GameManager : MonoBehaviour
     public void StartSinglePlayer()
     {
         gameMode = 1;
+
         player1.SetActive(true);
         player2.SetActive(false);
-
         bot.SetActive(true);
+
+        
+        player1.transform.position = spawnPoint1.position;
+        bot.transform.position = spawnPointBot.position;
+
+        player1.transform.rotation = Quaternion.identity;
+        bot.transform.rotation = Quaternion.identity;
 
         cam1.GetComponent<Camera>().rect = new Rect(0, 0, 1, 1);
         cam2.gameObject.SetActive(false);
 
-        gameActive = true;          
+        gameActive = true;
         Time.timeScale = 1f;
     }
     public void StartMultiplayer()
@@ -60,8 +68,10 @@ public class GameManager : MonoBehaviour
         gameMode = 2;
         player1.SetActive(true);
         player2.SetActive(true);
-
         bot.SetActive(false);
+
+        player1.transform.position = spawnPoint1.position;
+        player2.transform.position = spawnPoint2.position;
 
         cam1.GetComponent<Camera>().rect = new Rect(0, 0, 0.5f, 1);
         cam2.GetComponent<Camera>().rect = new Rect(0.5f, 0, 0.5f, 1);

@@ -7,10 +7,9 @@ public class Coin : MonoBehaviour
     bool isCollected = false;
     void Start()
     {
-
         if (gameManager == null)
         {
-            Debug.LogError("GameManager not found!");
+            gameManager = FindFirstObjectByType<GameManager>();
         }
     }
     void OnTriggerEnter(Collider other)

@@ -6,6 +6,10 @@ public class PlayerMovement : MonoBehaviour
     public float speed = 5f;
     public int playerID;
 
+    public float normalSpeed = 5f;
+    public float boostedSpeed = 10f;
+    private bool speedActive = false;
+
     public bool magnetActive = false;
     public float magnetRadius = 5f;
 
@@ -41,7 +45,16 @@ public class PlayerMovement : MonoBehaviour
             if (Input.GetKey(KeyCode.S)) moveZ = -1;
         }
 
-        transform.Translate(new Vector3(moveX, 0, moveZ) * speed * Time.deltaTime);
+        float currentSpeed = speedActive ? boostedSpeed : normalSpeed;
+        Vector3 moveDir = new Vector3(moveX, 0, moveZ).normalized;
+
+        if (moveDir != Vector3.zero)
+        {
+            transform.position += moveDir * currentSpeed * Time.deltaTime;
+
+            Quaternion targetRotation = Quaternion.LookRotation(moveDir);
+            transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 4f * Time.deltaTime);
+        }
     }
 
     public void ActivateMagnet(float duration)
@@ -100,12 +113,30 @@ public class PlayerMovement : MonoBehaviour
             }
         }
     }
+    public void ActivateSpeed(float duration)
+    {
+        StartCoroutine(SpeedBoost(duration));
+    }
 
+    IEnumerator SpeedBoost(float duration)
+    {
+        speedActive = true;
+
+        yield return new WaitForSeconds(duration);
+
+        speedActive = false;
+    }
     void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Magnet"))
         {
             ActivateMagnet(10f);
+            Destroy(other.gameObject);
+        }
+
+        if (other.CompareTag("Speed"))
+        {
+            ActivateSpeed(10f);
             Destroy(other.gameObject);
         }
     }

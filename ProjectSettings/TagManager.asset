@@ -9,6 +9,8 @@ TagManager:
   - Obstacle
   - Bot
   - Coin
+  - Magnet
+  - Speed
   layers:
   - Default
   - TransparentFX

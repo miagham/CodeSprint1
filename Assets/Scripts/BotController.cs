@@ -9,13 +9,17 @@ public class BotController : MonoBehaviour
     {
         if (!GameManager.instance.canMove) return;
 
-        FindClosestCoin();
+        if (targetCoin == null)
+        {
+            FindClosestCoin();
+        }
 
         if (targetCoin != null)
         {
             MoveToCoin();
         }
     }
+
     void FindClosestCoin()
     {
         GameObject[] coins = GameObject.FindGameObjectsWithTag("Coin");
@@ -33,12 +37,27 @@ public class BotController : MonoBehaviour
                 closest = coin.transform;
             }
         }
+
         targetCoin = closest;
     }
+
     void MoveToCoin()
     {
-        Vector3 direction = (targetCoin.position - transform.position).normalized;
-        transform.position += direction * speed * Time.deltaTime;
+        if (targetCoin == null) return;
+
+        Vector3 moveDir = (targetCoin.position - transform.position).normalized;
+
+        transform.position += moveDir * speed * Time.deltaTime;
+
+        if (moveDir != Vector3.zero)
+        {
+            Quaternion targetRotation = Quaternion.LookRotation(moveDir);
+            transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 2f * Time.deltaTime);
+        }
+
+        if (Vector3.Distance(transform.position, targetCoin.position) < 1f)
+        {
+            targetCoin = null;
+        }
     }
-   
 }

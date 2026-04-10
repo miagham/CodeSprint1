@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{B82037AA-E75D-BB5B-EBCF-91BF7AD9E6E5}</ProjectGuid>
+    <ProjectGuid>{A0797E3A-B476-AF9F-5C60-02983D1B23C5}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -70,6 +70,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
     <Compile Include="Assets\Scripts\Models\Lobby\LobbyTypeDef.cs" />
     <Compile Include="Assets\Scripts\Models\Lobby\LobbyMessage.cs" />
+    <Compile Include="Assets\Scripts\SpeedSpwaner.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
     <Compile Include="Assets\Scripts\Models\Lobby\Lobby.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_ExampleScript_01.cs" />
@@ -111,6 +112,7 @@
     <Compile Include="Assets\Scripts\Network\BrainCloudInterface.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
     <Compile Include="Assets\Scripts\Network\SessionManager.cs" />
+    <Compile Include="Assets\BTM_Assets\BTM_Items_Gems\Scripts\SimpleGemsAnim.cs" />
     <Compile Include="Assets\Scripts\PlayerMovement.cs" />
     <Compile Include="Assets\Scripts\Models\Lobby\MemberExtra.cs" />
     <Compile Include="Assets\Scripts\Coin.cs" />
@@ -126,6 +128,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
     <Compile Include="Assets\Scripts\Models\PlayerDataResponse.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
+    <Compile Include="Assets\Scripts\MagnetSpawner.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventCheck.cs" />
     <Compile Include="Assets\Scripts\GameManager.cs" />
@@ -1420,19 +1423,19 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Assembly-CSharp-firstpass.csproj">
-      <Project>{510AAAB4-1ADC-8D80-4AB5-25D1DB540CC9}</Project>
+      <Project>{05FF56AF-1B07-7A6C-A2DE-8A0331DB67ED}</Project>
       <Name>Assembly-CSharp-firstpass</Name>
     </ProjectReference>
     <ProjectReference Include="BrainCloud.csproj">
-      <Project>{15454C07-BB69-DF59-D978-97EB8E81E728}</Project>
+      <Project>{CF4B646B-9524-95D3-1F2E-362BA332911F}</Project>
       <Name>BrainCloud</Name>
     </ProjectReference>
     <ProjectReference Include="Photon.Realtime.csproj">
-      <Project>{A594F302-AA7A-2638-C445-2C492FF3A1E6}</Project>
+      <Project>{73555F21-A201-CD39-E7B9-D482643553AF}</Project>
       <Name>Photon.Realtime</Name>
     </ProjectReference>
     <ProjectReference Include="Photon.Chat.csproj">
-      <Project>{CC8A6790-971C-BB5C-4C0B-889EF7F131A2}</Project>
+      <Project>{290C937A-BB8A-79E9-3395-5D377BCC054A}</Project>
       <Name>Photon.Chat</Name>
     </ProjectReference>
   </ItemGroup>

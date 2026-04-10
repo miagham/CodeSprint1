@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{15454C07-BB69-DF59-D978-97EB8E81E728}</ProjectGuid>
+    <ProjectGuid>{CF4B646B-9524-95D3-1F2E-362BA332911F}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>BrainCloud</AssemblyName>
